@@ -1,0 +1,41 @@
+name: 🌟 申请入驻社区插件组织 / Nominate Plugin for Community Org
+description: 如果你开发了符合 AGY Dock 规范的插件，欢迎申请展示在社区收录榜中（或申请将仓库托管/镜像到社区组织）
+title: "[社区插件收录] "
+labels: ["community-plugin"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢为 AGY Dock 社区贡献插件！
+        - 如果你只是想让所有 AGY Dock 用户在软件内搜到并安装你的插件，直接前往 [第三方市场快捷投稿](https://github.com/haoan33/AGY-Dock/issues/new?template=submit-third-party-plugin.yml) 即可自动生效。
+        - 如果你还希望**把插件收录进社区精选墙**，或**希望将规范插件仓库挂到本社区组织下共同维护**，请填写下面信息：
+  - type: input
+    id: repo
+    attributes:
+      label: 插件 GitHub 仓库地址
+      placeholder: "https://github.com/username/my-agy-plugin"
+    validations:
+      required: true
+  - type: input
+    id: plugin_id
+    attributes:
+      label: 插件 ID（须与 agy-plugin.json 一致）
+      placeholder: "例如：alice.example-hud"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 期望参与方式
+      options:
+        - 收录到社区仓库精选展示名单
+        - 希望将仓库转移 / 共同托管到本社区组织名下
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 插件功能简介与演示截图（可选）
+      placeholder: 一句话介绍你的插件解决什么痛点，可粘贴截图。
+    validations:
+      required: false
