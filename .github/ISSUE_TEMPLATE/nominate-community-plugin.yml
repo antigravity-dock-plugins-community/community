@@ -1,41 +1,41 @@
-name: 🌟 申请入驻社区插件组织 / Nominate Plugin for Community Org
-description: 如果你开发了符合 AGY Dock 规范的插件，欢迎申请展示在社区收录榜中（或申请将仓库托管/镜像到社区组织）
-title: "[社区插件收录] "
+name: 🌟 申请入驻社区展示 / Nominate Plugin for Community Showcase
+description: 申请将符合 AGY Dock 规范的插件收录到社区展示榜或托管到社区组织 / Nominate a compliant plugin for the community showcase or organization hosting
+title: "[Community Plugin] "
 labels: ["community-plugin"]
 body:
   - type: markdown
     attributes:
       value: |
-        感谢为 AGY Dock 社区贡献插件！
-        - 如果你只是想让所有 AGY Dock 用户在软件内搜到并安装你的插件，直接前往 [第三方市场快捷投稿](https://github.com/haoan33/AGY-Dock/issues/new?template=submit-third-party-plugin.yml) 即可自动生效。
-        - 如果你还希望**把插件收录进社区精选墙**，或**希望将规范插件仓库挂到本社区组织下共同维护**，请填写下面信息：
+        感谢为 AGY Dock 社区贡献插件！/ Thank you for contributing to the AGY Dock community!
+        - 若希望所有用户直接在 AGY Dock 软件内搜到并安装，请直接提交 [第三方市场快捷投稿 / Third-Party Quick Submit](https://github.com/haoan33/AGY-Dock/issues/new?template=submit-third-party-plugin.yml)。
+        - 若还希望收录进社区精选展示墙，或希望将规范插件仓库挂到本社区组织共同维护，请填写下方信息 / Fill out below to join the showcase or org hosting:
   - type: input
     id: repo
     attributes:
-      label: 插件 GitHub 仓库地址
+      label: 插件 GitHub 仓库地址 / Plugin GitHub Repository URL
       placeholder: "https://github.com/username/my-agy-plugin"
     validations:
       required: true
   - type: input
     id: plugin_id
     attributes:
-      label: 插件 ID（须与 agy-plugin.json 一致）
-      placeholder: "例如：alice.example-hud"
+      label: 插件 ID（须与 agy-plugin.json 一致）/ Plugin ID
+      placeholder: "e.g. alice.example-hud"
     validations:
       required: true
   - type: dropdown
     id: mode
     attributes:
-      label: 期望参与方式
+      label: 期望参与方式 / Preferred Option
       options:
-        - 收录到社区仓库精选展示名单
-        - 希望将仓库转移 / 共同托管到本社区组织名下
+        - 收录到社区精选展示名单 / Add to Community Showcase (PLUGINS.md)
+        - 希望将仓库转移或共同托管到本社区组织 / Transfer or co-host repo under this community org
     validations:
       required: true
   - type: textarea
     id: summary
     attributes:
-      label: 插件功能简介与演示截图（可选）
-      placeholder: 一句话介绍你的插件解决什么痛点，可粘贴截图。
+      label: 插件简介与截图 / Summary & Screenshots (Optional)
+      placeholder: 简要介绍插件功能，可粘贴截图 / Brief summary of what your plugin does.
     validations:
       required: false

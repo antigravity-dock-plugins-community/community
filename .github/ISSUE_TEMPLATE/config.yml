@@ -1,14 +1,14 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 💬 发帖交流（创意许愿 / 插件自荐 / 开发求助）
+  - name: 💬 发帖交流 / Community Forum (Ideas, Showcase, Q&A)
     url: https://github.com/antigravity-dock-plugins-community/community/discussions
-    about: 去社区讨论区自由发帖，不需要走工单流程
-  - name: 🚀 投稿第三方插件（机器人自动安检并上架到 AGY Dock）
+    about: 去社区讨论区自由发帖 / Post ideas, showcase plugins, or ask questions in GitHub Discussions
+  - name: 🚀 投稿第三方插件（自动上架）/ Third-Party Marketplace Quick Submit
     url: https://github.com/haoan33/AGY-Dock/issues/new?template=submit-third-party-plugin.yml
-    about: 填写你的公开插件仓库地址，几分钟内自动收录进 AGY Dock 第三方市场
-  - name: 🏅 申请官方认证插件市场（人工源码复核）
+    about: 填写公开插件仓库地址，机器人安检通过后自动上架 / Auto-scan & list in AGY Dock Third-Party Marketplace
+  - name: 🏅 申请官方认证市场 / Official Marketplace Submission (Manual Review)
     url: https://github.com/haoan33/AGY-Dock/issues/new?template=submit-official-plugin.yml
-    about: 适合需要人工审阅源码或希望进入官方精选市场的插件
-  - name: 📦 获取一键开发模板仓库
+    about: 适合需要人工审阅源码的插件 / For plugins requiring manual source audit
+  - name: 📦 获取一键开发模板 / Get the Starter Plugin Template
     url: https://github.com/antigravity-dock-plugins-community/agy-plugin-template
-    about: 点 Use this template 即可一秒复制合规插件架构与自动打包脚本
+    about: 点 Use this template 一秒复制合规骨架 / Click Use this template to scaffold a compliant plugin
